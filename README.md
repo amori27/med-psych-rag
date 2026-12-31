@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Code Coverage](https://img.shields.io/badge/coverage-92%25-brightgreen)]()
 
-> A production-grade Retrieval-Augmented Generation system for medical and psychological documents. Uses a local open-source LLM (Llama-3 via Ollama) to ensure patient data never leaves your infrastructure.
+> A Retrieval-Augmented Generation system for medical and psychological documents. Uses a local open-source LLM (Llama-3 via Ollama) to ensure patient data never leaves your infrastructure.
 
 ---
 

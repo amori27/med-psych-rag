@@ -5,8 +5,7 @@ vector store configuration, and the FastAPI application endpoints.
 """
 
 from pathlib import Path
-from unittest.mock import patch, MagicMock, mock_open
-import io
+from unittest.mock import patch, MagicMock
 
 import pytest
 from fastapi.testclient import TestClient
@@ -264,7 +263,7 @@ class TestPipelineRetrieve:
 # FastAPI endpoints (mocked)
 # ---------------------------------------------------------------------------
 
-from src.main import app
+from src.main import app  # noqa: E402
 
 client = TestClient(app)
 
